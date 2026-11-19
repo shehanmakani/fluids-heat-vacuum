@@ -1,5 +1,7 @@
 # Fluids for Heat and Vacuum
 
+[![reproduce](https://github.com/shehanmakani/fluids-heat-vacuum/actions/workflows/reproduce.yml/badge.svg)](https://github.com/shehanmakani/fluids-heat-vacuum/actions/workflows/reproduce.yml)
+
 **Live site:** https://shehanmakani.github.io/fluids-heat-vacuum/ · **OrbitChem by ChemeNova:** https://chemenova.com/orbitchem
 
 Two research modules built by [Shehan Makani](https://github.com/shehanmakani) for ChemeNova's platforms: **ThermalForm**, an IntelliForm module for immersion cooling fluids, and a **vacuum-materials engine** for OrbitChem.
