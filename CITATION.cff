@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Fluids for Heat and Vacuum: ThermalForm and OrbitChem vacuum-materials engine"
+type: software
+authors:
+  - family-names: Makani
+    given-names: Shehan S.
+    orcid: "https://orcid.org/0009-0005-6746-308X"
+    affiliation: "ChemeNova LLC"
+license: MIT
+repository-code: "https://github.com/shehanmakani/fluids-heat-vacuum"
+url: "https://shehanmakani.github.io/fluids-heat-vacuum/"
+keywords:
+  - immersion cooling
+  - PFAS-free dielectric fluids
+  - outgassing
+  - ASTM E595
+  - space lubricants
+  - data center thermal management

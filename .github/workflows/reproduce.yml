@@ -1,0 +1,32 @@
+name: reproduce
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: ThermalForm tests and lead-blend table
+        working-directory: thermalform
+        run: |
+          python -m pytest -q
+          python evaluate_leads.py
+      - name: Space lubricant operating windows
+        working-directory: space/lubricants
+        run: python spacelub.py
+      - name: NASA outgassing model and ASTM E595 simulator
+        working-directory: space/outgassing
+        run: |
+          python profile.py
+          python model.py
+          python e595sim.py
